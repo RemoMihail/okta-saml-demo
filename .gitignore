@@ -1,0 +1,19 @@
+
+### `.gitignore`
+```gitignore
+# Terraform state
+*.tfstate
+*.tfstate.*
+*.tfvars
+*.tfvars.json
+.terraform/
+.terraform.lock.hcl
+
+# Crash logs
+crash.log
+*.crash
+
+# IDE/editor files
+.vscode/
+.idea/
+*.swp
